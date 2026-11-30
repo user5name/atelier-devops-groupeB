@@ -1,0 +1,16 @@
+.angular
+dist
+node_modules
+.env
+
+# Secrets et fichiers locaux
+.env
+.env.*
+!.env.example
+
+# Fichiers générés
+node_modules/
+.angular/
+dist/
+.DS_Store
+.DS_Store
